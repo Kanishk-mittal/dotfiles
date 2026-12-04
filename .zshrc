@@ -126,3 +126,9 @@ conda() {
     conda "$@"
 }
 eval "$(fnm env --use-on-cd)"
+# scans a directory for vm fiels and import that in virtualbox
+vbox-scan() {
+    local target_dir="${1:-.}"
+    find "$target_dir" -name "*.vbox" -exec VBoxManage registervm {} \;
+    echo "Scan complete. VMs registered!"
+}

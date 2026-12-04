@@ -101,7 +101,7 @@
     "pkl": "cd $dir && pkl eval -f yaml $fileName -o $fileNameWithoutExt.yaml",
     "gleam": "gleam run -m $fileNameWithoutExt"
   },
-  "terminal.integrated.defaultProfile.linux": "bash",
+  "terminal.integrated.defaultProfile.linux": "zsh",
   "terminal.external.linuxExec": "kitty",
   "workbench.startupEditor": "none",
   "network.meteredConnection": "off",
@@ -110,5 +110,11 @@
   "explorer.confirmDragAndDrop": false,
   "terminal.integrated.enableMultiLinePasteWarning": "never",
   "notebook.lineNumbers": "on",
-  "notebook.output.wordWrap": true
+  "notebook.output.wordWrap": true,
+  "python.createEnvironment.trigger": "off",
+  "chat.viewSessions.orientation": "stacked",
+  "workbench.editorAssociations": {
+    "*.copilotmd": "vscode.markdown.preview.editor",
+    "*.md": "vscode.markdown.preview.editor"
+  }
 }
